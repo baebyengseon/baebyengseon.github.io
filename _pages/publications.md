@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-### 8. Algara, Carlos, Byengseon Bae, Issac Hale, Michael Heseltine, and Evan Lieber. “The Rise of Amateur Candidate Pipelines & Declining Value of Candidate Experience in U.S. Senate Primaries, 1980–2024” Forthcoming at *Legislative Studies Quarterly*. [Link](https://doi.org/10.1111/lsq.70096)
+### 8. Algara, Carlos, Byengseon Bae, Issac Hale, Michael Heseltine, and Evan Lieber. “The Rise of Amateur Candidate Pipelines & Declining Value of Candidate Experience in U.S. Senate Primaries, 1980–2024” Forthcoming in *Legislative Studies Quarterly*. [Link](https://doi.org/10.1111/lsq.70096)
 
 Given the increasing nationalization of elections, research on U.S. electoral competition has shifted to emphasize same-party competition rather than general elections. Much of this work, especially arguments that electoral amateurs are increasingly likely to win party nominations, focuses almost exclusively on U.S. House elections, leaving the more competitive U.S. Senate largely outside systematic inquiry. In this manuscript, we address this gap by introducing new data covering all candidates who filed to run for the U.S. Senate from 1980 to 2024, including primary contestants and candidates who later withdrew. We provide three descriptive findings. First, inexperienced candidates increasingly enter Senate primaries, especially Republican ones, while the number of experienced candidates remains stable. Second, congruent with the House, candidate quality declines as a predictor of primary success and is now statistically insignificant in both parties. Third, we rule out fundraising convergence and call for further research on mechanisms shaping the declining value of candidate experience.
 
